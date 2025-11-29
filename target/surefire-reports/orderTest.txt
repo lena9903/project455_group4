@@ -1,0 +1,16 @@
+-------------------------------------------------------------------------------
+Test set: orderTest
+-------------------------------------------------------------------------------
+Tests run: 18, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 0.008 s <<< FAILURE! - in orderTest
+test02_MakeOrder_InvalidItem_Crash_Bug(orderTest)  Time elapsed: 0 s  <<< FAILURE!
+java.lang.AssertionError: FAIL: Bug Confirmed: System crashed (IllegalArgumentException) instead of handling invalid item gracefully and continuing loop!
+	at orderTest.test02_MakeOrder_InvalidItem_Crash_Bug(orderTest.java:66)
+
+test05_CalculateTotalPrice_NegativePrice_Bug(orderTest)  Time elapsed: 0 s  <<< FAILURE!
+java.lang.AssertionError: FAIL: Bug Confirmed: Total price is negative, meaning system allows negative-priced items!
+	at orderTest.test05_CalculateTotalPrice_NegativePrice_Bug(orderTest.java:126)
+
+test06_CalculateTotalPrice_NaN_Bug(orderTest)  Time elapsed: 0 s  <<< FAILURE!
+java.lang.AssertionError: FAIL: Bug Confirmed: Total price resulted in NaN!
+	at orderTest.test06_CalculateTotalPrice_NaN_Bug(orderTest.java:141)
+

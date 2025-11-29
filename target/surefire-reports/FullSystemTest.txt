@@ -1,0 +1,7 @@
+-------------------------------------------------------------------------------
+Test set: FullSystemTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.207 s <<< FAILURE! - in FullSystemTest
+test03_testInvalidMainMenuInput_Crash(FullSystemTest)  Time elapsed: 0.013 s  <<< FAILURE!
+java.lang.AssertionError: Expected exception: java.util.InputMismatchException
+

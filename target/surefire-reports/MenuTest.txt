@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: MenuTest
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.001 s <<< FAILURE! - in MenuTest
+test05_FindMenuItemsByName_Whitespace_Bug(MenuTest)  Time elapsed: 0 s  <<< FAILURE!
+java.lang.AssertionError: FAIL: Bug Confirmed: System failed to find item due to trailing whitespace!
+	at MenuTest.test05_FindMenuItemsByName_Whitespace_Bug(MenuTest.java:88)
+
+test06_FindMenuItemsByName_NullInput_Bug(MenuTest)  Time elapsed: 0 s  <<< FAILURE!
+java.lang.AssertionError: FAIL: Bug Confirmed: System crashed with NullPointerException for null input! Expected safe handling/return null.
+	at MenuTest.test06_FindMenuItemsByName_NullInput_Bug(MenuTest.java:100)
+
